@@ -6,6 +6,6 @@ Welcome to the BallBlaster wiki!
 
 + [Functionalities and MVP List](Functionalities-and-MVPs-List)
 + [Architecture and Technologies](Architecture-and-Technologies)
-+ [Wireframes](Wirefranes)
++ [Wireframes](Wireframes)
 + [Timeline](Timeline)
 + [Bonus Features](Bonus-Features)
