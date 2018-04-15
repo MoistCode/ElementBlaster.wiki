@@ -2,6 +2,8 @@
 Setup all necessary Node modules, including getting webpack up and running. Create webpack.config.js as well as package.json. Write a basic entry file and the bare bones of all 6 scripts outlined above.
 - [ ] Create a `webpack.config.js` file
 - [ ] Generate `bundle.js` and ensure it's working with the entry file
+- [ ] Collision detection tutorials
+- [ ] Projectiles tutorials
 - [ ] Create basic visual frames
 - [ ] Barebones of the 6 scripts above
 
