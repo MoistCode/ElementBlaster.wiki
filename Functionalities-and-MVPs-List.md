@@ -1,31 +1,31 @@
 ## Functionalities & MVPs List
 
-Game
+**Game**
 * Fits on a standard screen without scrolling
 * Shows current classical element
 * Shows current power-up and timer
 
-HumanPlayers
+**HumanPlayers**
 * Can shoot elements of four types
 * Can change type of element blasted
 * Increases health when successfully blasting a ball
 
-ComputerPlayers
+**ComputerPlayers**
 * Can shoot elements on four types
 * Automated dodge percentage
 * Automated counterattack percentage
 
-Power-Ups
+**Power-Ups**
 * Player gets increase blast strength if Power+ is picked up for 10 seconds
 * Player gets increase health percentage if Health%+ if picked up for 10 seconds
 * Player becomes invincible for 5 seconds if Invincibility is picked up
 * Player gets increase blast radius if Radius+ is picked up for 10 seconds
 
-Controls
+**Controls**
 * Movement responds to WASD controls AND arrows
 * Blasting responds to left mouse click
 
-Settings
+**Settings**
 * Start button is shown
   * Game does not automatically start
   * Game starts upon clicking 'Start'
