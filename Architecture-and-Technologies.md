@@ -1,8 +1,9 @@
 This project will be implemented using the following technologies:
 
 * Vanilla JavaScript for overall structure and game logic
-* `HTML5 Canvas` for DOM manipulation and rendring
+* `HTML5 Canvas` for DOM manipulation and rendering
 * `Webpack` to bundle and serve up various scripts
+* CSS for styling purposes
 
 In addition to the webpack entry file, `game.js`, there will be six other scripts involved in this project:
 
