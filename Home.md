@@ -4,7 +4,7 @@ Welcome to the BallBlaster wiki!
 
 [BallBlaster]()  
 
-+ [Functionalities and MVP List](functionalities-and-mvp-list)
++ [Functionalities and MVP List](Functionalities-and-MVPs-List)
 + [Architecture and Technologies](architeture-and-technologies)
 + [Wireframes](wireframes)
 + [Timeline](timeline)
