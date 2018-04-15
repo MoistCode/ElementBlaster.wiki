@@ -24,6 +24,7 @@
 **Controls**
 * Movement responds to WASD controls AND arrows
 * Blasting responds to left mouse click
+* Changing elements responds to tab
 
 **Settings**
 * Start button is shown
