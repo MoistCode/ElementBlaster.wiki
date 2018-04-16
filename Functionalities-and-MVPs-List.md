@@ -22,7 +22,6 @@
 * Player gets increase blast radius if Radius+ is picked up for 10 seconds
 
 **Controls**
-* Movement responds to WASD controls AND arrows
 * Blasting responds to left mouse click
 * Changing elements responds to tab
 
@@ -32,6 +31,5 @@
   * Game starts upon clicking 'Start'
 * Clear rules of the game are shown
   * Shows the elements, their strengths, and their weaknesses
-* Keyboard controls are depicted 
 * Allows users to mute music
 * Allows users to increase number to Computer Players
